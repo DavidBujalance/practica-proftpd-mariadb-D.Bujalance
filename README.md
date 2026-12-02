@@ -18,7 +18,7 @@ Se han creado dos grupos de seguridad, SG-FTP y SG-BD.
 - SSH: puerto 22.
 - FTP: puerto 21.
 - FTP pasivo: puertos 49152-65534.
-- MariaDB: puerto 3306, únicamente accesible desde el servidor FTP.
+- MariaDB: puerto 3306, únicamente accesible desde el servidor FTP (por su ip privada).
 - ICMP: para comprobar la conectividad entre las máquinas.
 
 ## MariaDB
@@ -42,7 +42,7 @@ Posteriormente se han creado dos usuarios virtuales, kevin y asier, almacenando 
 | Conectividad entre servidores | Correcto |
 | Conexión remota a MariaDB | Correcto |
 | Inicio de sesión con Kevin | Correcto |
-| Inicio de sesión con contraseña incorrecta | Acceso denegado |
+| Inicio de sesión con contraseña incorrecta | Acceso denegado por contraseña erronea|
 | Enjaulamiento del usuario | Correcto |
 | Creación automática del directorio | Correcto |
 | Subida de prueba.txt | Correcto |
