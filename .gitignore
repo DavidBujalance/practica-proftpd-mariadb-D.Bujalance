@@ -1,0 +1,5 @@
+*.pem
+*.pcap
+*.orig
+sql.conf
+.env
